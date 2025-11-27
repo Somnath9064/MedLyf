@@ -1,0 +1,8 @@
+{
+  "name": "Copy of MedLyf",
+  "description": "Hyperlocal 10-minute medicine delivery app with prescription upload and emergency mode.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
